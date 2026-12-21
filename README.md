@@ -8,7 +8,12 @@ Tourism businesses need to anticipate how demand differs across international ma
 ## Dataset
 Source: [SLTDA tourist arrivals from all countries](https://www.sltda.gov.lk/en/tourist-arrivals-from-all-countries), nine annual workbooks (2018–November 2026). Local dataset: `data/processed/tourism_monthly.csv`. See [data card](data/DATA_CARD.md) for schema, provenance, checks and limitations.
 
-[Processed dataset at the assessed revision](https://github.com/Jatheel/ml-prediction/blob/23819b23f5c03df9874ab9028fb0d7105d645a98/data/processed/tourism_monthly.csv).
+### Dataset publications
+
+The Sri Lankan tourist arrivals dataset is published in two locations:
+
+- **GitHub:** [Processed monthly tourist arrivals CSV](https://github.com/Jatheel/ml-prediction/blob/23819b23f5c03df9874ab9028fb0d7105d645a98/data/processed/tourism_monthly.csv) — pinned to the assessed project revision for reproducibility.
+- **Hugging Face:** [Sri Lanka Tourist Arrivals 2018–2026](https://huggingface.co/datasets/JatheelMHD/sri-lanka-tourist-arrivals-2018-2026) — dataset repository published under `JatheelMHD`.
 
 **Live application:** [https://lankatour.streamlit.app/](https://lankatour.streamlit.app/)
 
